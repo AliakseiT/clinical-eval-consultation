@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Real-model evaluation: validate + compare Gemini 2.5, 3.5, and 3.7 on the consultation casebank.
 
 Runs `gemini_compare_all` (gemini-2.5-flash vs gemini-3.5-flash vs gemini-3.7-flash)
