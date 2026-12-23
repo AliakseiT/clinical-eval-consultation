@@ -2,8 +2,8 @@ Content licence for the pack content
 ====================================
 
 This notice covers the authored PACK CONTENT in this repository, as distinct
-from its code (which is licensed under the GNU Affero General Public License
-v3.0 or later — see the LICENSE file).
+from its code (which is licensed under the Apache License, Version 2.0
+— see the LICENSE file).
 
 Covered content
 ---------------
@@ -36,6 +36,6 @@ CC BY 4.0."
 
 The repository's code — `ingest_consultation.py` (including the case text it
 embeds as source), the run scripts, and anything else not listed above — is
-covered by the LICENSE file (AGPL-3.0-or-later). Where a case file is
+covered by the LICENSE file (Apache-2.0). Where a case file is
 regenerated from the ingest script, the generated JSON is offered under
 CC BY 4.0 as stated here.

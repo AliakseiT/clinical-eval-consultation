@@ -45,7 +45,7 @@ Run outputs (`runs/`) are immutable, content-hash-pinned artifacts. Historic run
 ## Licensing
 
 - **Code** (`ingest_consultation.py`, run scripts, and everything not listed
-  below): **AGPL-3.0-or-later**, same license as the
+  below): **Apache-2.0**, same license as the
   [validrig](https://github.com/AliakseiT/validrig) engine — full text in
   [`LICENSE`](LICENSE).
 - **Pack content** (cases, rubric, adjudication expectations, authored pack
